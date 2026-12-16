@@ -1,0 +1,7 @@
+# kept in git, but left out of the registry package
+.github/
+tests/
+requirements-dev.txt
+CONTRIBUTING.md
+SECURITY.md
+.comfyignore
